@@ -411,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/Sumukha53/LeetCode-qns/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Sumukha53/LeetCode-qns/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Sumukha53/LeetCode-qns/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sumukha53/LeetCode-qns/tree/master/3884-first-matching-character-from-both-ends) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/Sumukha53/LeetCode-qns/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Prefix Sum
 |  |
@@ -699,6 +700,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Sumukha53/LeetCode-qns/tree/master/0005-longest-palindromic-substring) |
 | [0141-linked-list-cycle](https://github.com/Sumukha53/LeetCode-qns/tree/master/0141-linked-list-cycle) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sumukha53/LeetCode-qns/tree/master/3884-first-matching-character-from-both-ends) |
 ## Manacher
 |  |
 | ------- |
